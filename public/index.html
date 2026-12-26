@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>树洞 · 把话放进树里</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="site-header">
+        <div class="mark">🌳</div>
+        <h1>树洞</h1>
+        <p class="sub">有些话说出来很难，那就放进树里。</p>
+        <p class="stats">
+          已有 <b id="statTotal">0</b> 条心事，来自 <b id="statProvince">0</b> 个省份
+        </p>
+      </header>
+
+      <section class="compose">
+        <div class="compose-top">
+          <input
+            id="nickname"
+            type="text"
+            maxlength="16"
+            placeholder="你的昵称（随便起一个）"
+            autocomplete="off"
+          />
+          <span class="counter"><i id="count">0</i>/300</span>
+        </div>
+        <textarea
+          id="content"
+          maxlength="300"
+          rows="4"
+          placeholder="想说什么就写下来吧，这里没有熟人……"
+        ></textarea>
+        <div class="compose-foot">
+          <p class="hint" id="hint">留言会记录你的 IP 归属省份，不会公开完整地址。</p>
+          <button id="submit" class="btn-primary" type="button">投进树洞</button>
+        </div>
+      </section>
+
+      <section class="list" id="list"></section>
+      <p class="empty" id="empty" hidden>树洞还很安静，你可以是第一个说话的人。</p>
+
+      <footer class="site-footer">
+        Web 开发实践 · 董鹏 · 249210220
+      </footer>
+    </div>
+
+    <div class="toast" id="toast"></div>
+    <script src="app.js"></script>
+  </body>
+</html>
