@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: treehole-249210220
+    runtime: node
+    plan: free
+    region: singapore
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /249210220/
+    envVars:
+      - key: NODE_VERSION
+        value: 22.11.0
