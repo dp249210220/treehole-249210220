@@ -1,0 +1,23 @@
+{
+  "name": "treehole-249210220",
+  "version": "3.0.0",
+  "private": true,
+  "description": "个性化树洞网站 —— Web开发实践期末大作业（Node.js + Express + SQLite）",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node tools/seed-demo.js",
+    "clear": "node tools/clear-demo.js"
+  },
+  "keywords": [
+    "treehole",
+    "express",
+    "sqlite"
+  ],
+  "author": "董鹏 249210220",
+  "license": "MIT",
+  "dependencies": {
+    "better-sqlite3": "^12.4.1",
+    "express": "^5.1.0"
+  }
+}
